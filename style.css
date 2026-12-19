@@ -1,5 +1,6 @@
 :root { color-scheme: dark; --ink: #27231e; --paper: #e8d5ad; --brass: #b8873d; }
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html,body { width:100%; min-height:100%; }
 body { margin: 0; min-height: 100vh; display: grid; place-items: center; overflow-x:hidden; background: #171512; color: var(--ink); font-family: Georgia, serif; }
 .game-shell { width: min(1100px, 100vw); padding: clamp(8px,2vw,18px); }
