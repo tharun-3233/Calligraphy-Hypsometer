@@ -11,6 +11,16 @@
     <header class="masthead"><span class="sigil">G1429</span><h1>Calligraphy Hypsometer</h1><span class="edition">Field Edition · 1897</span></header>
     <section class="canvas-frame">
       <canvas id="gameCanvas" aria-label="Game canvas"></canvas>
+      <div class="game-hud" id="gameHud" aria-live="polite">
+        <div class="hud-top"><span class="hud-level" id="hudLevel">LEVEL I</span><span id="hudObjective">OBJECTIVE: ALIGN THE HYPSONOMETER</span><button id="pauseButton" type="button">Ⅱ Pause</button></div>
+        <div class="hud-grid">
+          <div class="hud-card timer-card"><span>⌛ TIME</span><strong id="hudTimer">55s</strong><i id="hudTimerBar"></i></div>
+          <div class="hud-card combo-card"><span>✒ COMBO</span><strong id="hudCombo">0×</strong><small id="hudComboHint">Clean passes extend time</small></div>
+          <div class="hud-card"><span>⌁ ELEVATION</span><strong id="hudElevation">0 / 0</strong><small id="hudCheckpoint">Checkpoint: START</small></div>
+          <div class="hud-card tube-card"><span>◉ TUBE BOIL</span><strong id="hudBoil">0%</strong><div class="hud-scale"><i id="hudBoilMarker"></i></div><small id="hudHypso">Hypsometer: READY</small></div>
+        </div>
+        <div class="hud-bottom"><span id="hudSpill">INK ROUTE: CLEAR</span><span id="hudPlayer">PLAYER: IDLE</span><span id="hudFeedback"></span></div>
+      </div>
       <div class="menu-screen" id="menuScreen">
         <div class="menu-ornament ornament-left">❧</div><div class="menu-ornament ornament-right">❧</div>
         <div class="menu-kicker">An instrument for the adventurous hand</div>
