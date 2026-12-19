@@ -17,11 +17,12 @@
         <h2>G1429</h2><h3>Calligraphy <em>Hypsometer</em></h3>
         <p class="menu-rule">✦ &nbsp; A field journal of height, ink, and discovery &nbsp; ✦</p>
         <nav class="menu-actions" aria-label="Main menu">
-          <button data-action="play">Play Game</button><button data-action="how">How to Play</button><button data-action="levels">Level Selection</button><button data-action="settings">Settings</button><button data-action="credits">Credits</button>
+          <button data-action="play">Play Game</button><button data-action="how">How to Play</button><button data-action="levels">Level Selection</button><button data-action="settings">Settings</button><button data-action="credits">Credits</button><button class="replay-link" data-action="replay">↻ Replay Tutorial</button>
         </nav>
         <div class="menu-note">Est. 1897 · Volume I</div>
       </div>
       <div class="dialog" id="dialog" hidden><div class="dialog-card"><button class="close" data-action="close" aria-label="Close">×</button><div id="dialogContent"></div></div></div>
+      <div class="tutorial" id="tutorial" hidden><div class="tutorial-paper"><div class="tutorial-top"><span>FIELD MANUAL · G1429</span><span id="tutorialProgress">01 / 12</span></div><div class="tutorial-stage"><div class="demo-art"><div class="demo-tube"></div><div class="demo-ink"></div><div class="demo-player">✒</div></div><div class="tutorial-copy"><div class="step-kicker" id="tutorialKicker"></div><h4 id="tutorialTitle"></h4><p id="tutorialBody"></p><div class="practice" id="tutorialPractice" hidden>Try it: <kbd>A</kbd><kbd>D</kbd><kbd>Space</kbd><strong id="practiceStatus">Awaiting input…</strong></div></div></div><div class="tutorial-bottom"><div class="progress-track"><i id="tutorialBar"></i></div><div class="tutorial-actions"><button class="text-button" data-tutorial="skip">Skip Tutorial</button><button data-tutorial="prev">Previous</button><button data-tutorial="next">Next</button><button class="primary" data-tutorial="start" hidden>Start Game</button></div></div></div></div>
       <div class="loading" id="loading">Preparing the field notebook…</div>
     </section>
     <footer class="controls"><span>Move: <b>A</b> <b>D</b> / <b>←</b> <b>→</b></span><span>Jump: <b>W</b> <b>↑</b> <b>Space</b></span><span>Restart: <b>R</b></span></footer>
