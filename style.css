@@ -1,0 +1,15 @@
+:root { color-scheme: dark; --ink: #27231e; --paper: #e8d5ad; --brass: #b8873d; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #171512; color: var(--ink); font-family: Georgia, serif; }
+.game-shell { width: min(1100px, 100vw); padding: 18px; }
+.masthead { display: flex; align-items: baseline; gap: 14px; padding: 8px 10px 12px; color: #dbc28f; border-bottom: 1px solid #806334; }
+.masthead h1 { margin: 0; font-size: clamp(1.3rem, 3vw, 2.1rem); font-weight: 500; letter-spacing: .04em; }
+.sigil { color: #d49a43; font-weight: bold; letter-spacing: .15em; }
+.edition { margin-left: auto; color: #9e8b6a; font-size: .78rem; text-transform: uppercase; letter-spacing: .12em; }
+.canvas-frame { position: relative; margin-top: 14px; border: 7px solid #6f4b27; box-shadow: 0 0 0 2px #c29652, 0 14px 36px #0008; background: #dcc397; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.loading { position: absolute; inset: 0; display: grid; place-items: center; background: #d7bd8dcc; font-size: 1.2rem; transition: opacity .4s; }
+.loading.hidden { opacity: 0; pointer-events: none; }
+.controls { display: flex; gap: 24px; justify-content: center; padding: 12px; color: #b9a17b; font-size: .85rem; }
+.controls b { display: inline-block; padding: 1px 5px; border: 1px solid #88704b; border-radius: 3px; color: #e2c48d; }
+@media (max-width: 650px) { .masthead { flex-wrap: wrap; } .edition { margin-left: 0; width: 100%; } .controls { flex-wrap: wrap; gap: 10px 18px; } }
